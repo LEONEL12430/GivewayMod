@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "giveawaymod",
+  "version": "${version}",
+  "name": "Giveaway Mod",
+  "description": "Twitch giveaway menu + HUD with Doors, Cart Race and Boat Race winner minigames.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.giveaway.GiveawayMod"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
