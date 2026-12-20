@@ -16,10 +16,13 @@ jobs:
           java-version: '25'
 
       - name: Build mod
-        run: chmod +x gradlew && ./gradlew build
+        run: gradle build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: giveawaymod-jar
           path: build/libs/*.jar
+
+
+
